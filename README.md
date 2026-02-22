@@ -73,4 +73,4 @@ The objective of this dashboard is to analyze customer churn behavior, identify 
 ---
 
 ### 🔹 Page 2 – Customer Segmentation & Risk Analysis
-![Customer Segmentation & Risk Analysis](customer_risk_analysis.png)
+![Customer Segmentation & Risk Analysis](Customer_Churn_Analysis/Customer_Segmentation_&_Risk_Analysis.png)
