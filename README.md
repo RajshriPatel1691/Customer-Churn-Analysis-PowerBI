@@ -68,7 +68,7 @@ The objective of this dashboard is to analyze customer churn behavior, identify 
 ## 📷 Dashboard Preview
 
 ### 🔹 Page 1 – Executive Summary
-![Executive Summary](executive_summary.png)
+![Executive Summary](Customer_Churn_Analysis/Executive_Summary.png)
 
 ---
 
